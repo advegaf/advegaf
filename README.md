@@ -26,11 +26,11 @@ security code I write or check line by line myself.
 <!-- activity:start -->
 | | | |
 |---|---|---|
-| [sim-note](https://github.com/advegaf/sim-note) | TypeScript | updated today |
+| [sim-note](https://github.com/advegaf/sim-note) | TypeScript | updated yesterday |
+| [respondus-vm-lab](https://github.com/advegaf/respondus-vm-lab) | Shell | updated 11 days ago |
 | [neetcode-submissions](https://github.com/advegaf/neetcode-submissions) | Python | updated 1 month ago |
 | [kinn](https://github.com/advegaf/kinn) | Swift | updated 1 month ago |
 | [dialed-in](https://github.com/advegaf/dialed-in) | Swift | updated 2 months ago |
-| [wave](https://github.com/advegaf/wave) | Swift | `v0.7.3` updated 2 months ago |
 <!-- activity:end -->
 
 [advegaf.com](https://advegaf.com) · advegaf@tamu.edu
