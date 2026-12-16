@@ -26,7 +26,7 @@ security code I write or check line by line myself.
 <!-- activity:start -->
 | | | |
 |---|---|---|
-| [sim-note](https://github.com/advegaf/sim-note) | TypeScript | updated 7 days ago |
+| [sim-note](https://github.com/advegaf/sim-note) | TypeScript | updated today |
 | [respondus-vm-lab](https://github.com/advegaf/respondus-vm-lab) | Shell | updated 18 days ago |
 | [neetcode-submissions](https://github.com/advegaf/neetcode-submissions) | Python | updated 1 month ago |
 | [kinn](https://github.com/advegaf/kinn) | Swift | updated 1 month ago |
