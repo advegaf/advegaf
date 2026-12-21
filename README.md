@@ -1,5 +1,5 @@
 Computer engineering at Texas A&M, graduating December 2027. I build iOS apps and
-the backends under them. Software engineering intern at Goldman Sachs, summer 2026.
+the backends under them. Software engineering intern @ Cloudflare. Prev @ Goldman Sachs.
 
 Most of what I care about sits in the failure paths: the webhook pipeline that
 survives Stripe redelivering an invoice event, the check-in credential that closes
